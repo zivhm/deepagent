@@ -1,2 +1,7 @@
 .env
 .ignored/
+.venv/
+__pycache__/
+uv.lock
+.python-version
+.idea/
